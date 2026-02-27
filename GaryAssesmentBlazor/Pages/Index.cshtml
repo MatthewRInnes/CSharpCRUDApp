@@ -1,0 +1,19 @@
+@page
+@model IndexModel
+@{
+    // Simple title for the home page.
+    ViewData["Title"] = "Home page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome to my assesment site</h1>
+    <p>
+        This small web app lets you add, edit and delete products<br />
+        it is mainly for practise with Razor Pages and Entity Framework.
+    </p>
+
+    <!-- Big button so it is easy to find the products section. -->
+    <p class="mt-4">
+        <a class="btn btn-lg btn-primary" asp-page="/Products/Index">Go to Products</a>
+    </p>
+</div>

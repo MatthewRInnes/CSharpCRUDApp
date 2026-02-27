@@ -1,0 +1,34 @@
+@page
+@model GaryAssesmentBlazor.Pages.Products.DetailsModel
+@{
+    // Title for the details page.
+    ViewData["Title"] = "Product Details";
+}
+
+<h1>Product Details</h1>
+
+<!-- This section shows one product in a simple read only way. -->
+<dl class="row">
+    <dt class="col-sm-2">Name</dt>
+    <dd class="col-sm-10">@Model.Product?.Name</dd>
+
+    <dt class="col-sm-2">Description</dt>
+    <dd class="col-sm-10">@Model.Product?.Description</dd>
+
+    <dt class="col-sm-2">Price</dt>
+    <dd class="col-sm-10">@Model.Product?.Price.ToString("C")</dd>
+
+    <dt class="col-sm-2">Category</dt>
+    <dd class="col-sm-10">@Model.Product?.Category</dd>
+
+    <dt class="col-sm-2">Stock</dt>
+    <dd class="col-sm-10">@Model.Product?.StockQuantity</dd>
+
+    <dt class="col-sm-2">Created</dt>
+    <dd class="col-sm-10">@Model.Product?.CreatedDate.ToShortDateString()</dd>
+</dl>
+
+<!-- Links so the user can go back or go straight to edit. -->
+<a asp-page="Edit" asp-route-id="@Model.Product?.Id" class="btn btn-warning">Edit</a>
+<a asp-page="Index" class="btn btn-secondary">Back to List</a>
+
